@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.font-outfit {
+    font-family: 'Outfit', sans-serif;
+  }
+  
+  .font-young {
+    font-family: 'Young Serif', serif;
+  }
+  
